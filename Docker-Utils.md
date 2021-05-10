@@ -17,6 +17,7 @@ docker pull radarku/ardupilot-sitl
 
 * ## Config WSL for windows
 
+Source: https://codefellows.github.io/setup-guide/windows/
 In the Search box next to the Windows Menu, type Turn Windows Features On Or Off and hit enter.
 A window will pop up with a list of folders with checkboxes next to them.
 Scroll down and check the boxes for
@@ -29,13 +30,18 @@ Containers
 Once this operation is complete, you will need to restart your system and then continue the steps below
 NOTE: This page might not open after restart, so be sure to make note of the url or bookmark it.
 
-* ## Install Windows Terminal & Configure for WSL 2
 After you reboot, install the “Windows Terminal” app from the Microsoft Store. If you have any trouble locating it, view it on the web.
 
 This will allow you have multiple command-line interface “tabs” open at once, which makes development a lot easier.
 Once it’s installed, open Windows Terminal. It should identify as Powershell.
 
-* ## Correct: "WslRegisterDistribution failed with error: 0xc03a001a"
+### Set Ubuntu as WSL
+
+`wsl --set-default-version 2`  
+`wsl -l -v`  
+`wsl --set-version Ubuntu-18.04 2`   
+
+### Correct: "WslRegisterDistribution failed with error: 0xc03a001a"
 
 source: https://utf9k.net/blog/wsl2-vhd-issue/
 
