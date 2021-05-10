@@ -1,0 +1,8 @@
+* ## Commands to install Docker in different Folders (exute as administrator):
+
+`mklink /j "C:\ProgramData\Docker" "D:\Programas\Data\Docker"`  
+`mklink /j "C:\ProgramData\DockerDesktop" "D:\Programas\Data\DockerDesktop"`  
+`mklink /j "C:\Program Files\Docker" "D:\Programas\Docker"`  
+`mklink /j "C:\Users\andre\AppData\Local\Docker" "D:\Programas\Docker\Data\User"`  
+
+
