@@ -11,5 +11,5 @@
 
 soon
 
-* ## Container in Use
+* ## Containers in Use
 docker pull radarku/ardupilot-sitl
