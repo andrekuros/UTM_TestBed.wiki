@@ -5,4 +5,10 @@
 `mklink /j "C:\Program Files\Docker" "D:\Programas\Docker"`  
 `mklink /j "C:\Users\andre\AppData\Local\Docker" "D:\Programas\Docker\Data\User"`  
 
+***
+
+* ## Configuration Docker Desktop Wsl to Ubuntu:
+
+soon
+
 
