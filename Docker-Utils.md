@@ -28,3 +28,9 @@ Containers
 > Hyper-V (and as many sub-items as you can activate)
 Once this operation is complete, you will need to restart your system and then continue the steps below
 NOTE: This page might not open after restart, so be sure to make note of the url or bookmark it.
+
+* ## Install Windows Terminal & Configure for WSL 2
+After you reboot, install the “Windows Terminal” app from the Microsoft Store. If you have any trouble locating it, view it on the web.
+
+This will allow you have multiple command-line interface “tabs” open at once, which makes development a lot easier.
+Once it’s installed, open Windows Terminal. It should identify as Powershell.
