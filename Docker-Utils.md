@@ -34,3 +34,12 @@ After you reboot, install the “Windows Terminal” app from the Microsoft Stor
 
 This will allow you have multiple command-line interface “tabs” open at once, which makes development a lot easier.
 Once it’s installed, open Windows Terminal. It should identify as Powershell.
+
+* ## Correct: "WslRegisterDistribution failed with error: 0xc03a001a"
+
+source: https://utf9k.net/blog/wsl2-vhd-issue/
+
+You’d never know it but your WSL packages live under %LOCALAPPDATA%/packages/<distro title surrounded by nonsense>. In my case, Debian lives at C:\Users\Marcus\AppData\Local\Packages\TheDebianProject.DebianGNULinux_76v4gfsz19hv4. If you visit your distro’s respective folder, you’ll find no virtual disk image in sight.
+
+The terms “uncompressed and unencrypted” tipped me off to check those blasted “advanced settings”. Under Right Click -> Properties -> General -> Advanced, I spotted Compress contents to save disk space was ticked for some reason. Unchecking it, then rerunning the WSL 1 -> 2 conversion worked as you’d hope.
+
