@@ -51,8 +51,8 @@ The terms “uncompressed and unencrypted” tipped me off to check those blaste
 
 ### Commit Changes of a container
   
-docker ps  
-docker commit "process id"  "new name"  
+    docker ps  
+    docker commit "process id"  "new name"  
   
 
 ***
