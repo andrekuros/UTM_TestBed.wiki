@@ -50,7 +50,9 @@ You’d never know it but your WSL packages live under %LOCALAPPDATA%/packages/<
 The terms “uncompressed and unencrypted” tipped me off to check those blasted “advanced settings”. Under Right Click -> Properties -> General -> Advanced, I spotted Compress contents to save disk space was ticked for some reason. Unchecking it, then rerunning the WSL 1 -> 2 conversion worked as you’d hope.
 
 ### Commit Changes of a container
+  
+docker ps  
+docker commit "process id"  "new name"  
+  
 
-docker ps
-docker commit <process id>  <new name>
-
+***
