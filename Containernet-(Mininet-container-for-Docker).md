@@ -9,11 +9,11 @@ Run interactive container and drop to shell
 
 Containetnet Docker did not work "off-the-shelf". To amke it work was necessary to install it in the docker base kernel.
 
-`$ sudo apt-get install ansible git aptitude`
-`$ git clone https://github.com/containernet/containernet.git`
-`$ cd containernet/ansible`
-`$ sudo ansible-playbook -i "localhost," -c local install.yml`
-`$ cd ..`
-`sudo make develop`
-`# or `
-`sudo make install`
+`$ sudo apt-get install ansible git aptitude`  
+`$ git clone https://github.com/containernet/containernet.git`  
+`$ cd containernet/ansible`  
+`$ sudo ansible-playbook -i "localhost," -c local install.yml`  
+`$ cd ..`  
+`sudo make develop`  
+`# or `  
+`sudo make install`  
