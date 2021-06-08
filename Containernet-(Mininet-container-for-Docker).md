@@ -6,3 +6,14 @@ Run interactive container and directly start containernet example
   
 Run interactive container and drop to shell   
 ``$ docker run --name containernet -it --rm --privileged --pid='host' -v /var/run/docker.sock:/var/run/docker.sock containernet/containernet   /bin/bash``
+
+Containetnet Docker did not work "off-the-shelf". To amke it work was necessary to install it in the docker base kernel.
+
+`$ sudo apt-get install ansible git aptitude`
+`$ git clone https://github.com/containernet/containernet.git`
+`$ cd containernet/ansible`
+`$ sudo ansible-playbook -i "localhost," -c local install.yml`
+`$ cd ..`
+`sudo make develop`
+`# or `
+`sudo make install`
