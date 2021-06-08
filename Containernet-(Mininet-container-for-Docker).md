@@ -15,8 +15,7 @@ Containetnet Docker did not work "off-the-shelf". To amke it work was necessary 
 `$ sudo ansible-playbook -i "localhost," -c local install.yml`  
 
 
+
 ``docker run --name containernet -it --rm --privileged --pid='host' -p 14550:14550/udp -v d:/ShareCont:/containernet/examples -v /var/run/docker.sock:/var/run/docker.sock containernet/containernet   /bin/bash``
-`$ cd ..`  
-`sudo make develop`  
-`# or `  
-`sudo make install`  
+
+
