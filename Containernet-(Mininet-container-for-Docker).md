@@ -1,4 +1,4 @@
-##Container net Docekr Origin
+# Container net Docekr Origin
 
 https://hub.docker.com/r/containernet/containernet/
 
@@ -20,20 +20,20 @@ Containetnet Docker did not work "off-the-shelf". To amke it work was necessary 
 `$ sudo ansible-playbook -i "localhost," -c local install.yml`  
 
 
-#Solution to access files
+# Solution to access files
  
  In VM share through interface ubuntu
  Samba need to chande minimal protocol (20.04)
  
-#Run ContainerNet
+# Run ContainerNet
  sudo docker run --name containernet -it --rm --privileged --pid='host' -v /home/kuros/share:/containernet/examples -v /var/run/docker.sock:/var/run/docker.sock containernet/containernet  /bin/bash
  
-#Using Portainer.io
+# Using Portainer.io
  
- ``docker run -d -p 8000:8000 -p 9000:9000 --name=portainer --restart=always -v /var/run/docker.sock:/var/run/docker.sock -v portainer_data:/data portainer/portainer-ce``
+ ``  docker run -d -p 8000:8000 -p 9000:9000 --name=portainer --restart=always -v /var/run/docker.sock:/var/run/docker.sock -v portainer_data:/data portainer/portainer-ce  ``
  http://0.0.0.0:9000
  
-#Using px4 SITL - Exporting port
+# Using px4 SITL - Exporting port
  
  docker run --rm -it jonasvautherin/px4-gazebo-headless 192.168.0.3
  
