@@ -5,8 +5,7 @@ File to Set Initial Params:
       
     param set MAV_SYS_ID $((px4_instance+1))  
     param set MAV_PROTO_VER 2
-   
-***
+
     
 
 
