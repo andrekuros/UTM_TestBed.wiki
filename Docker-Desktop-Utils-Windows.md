@@ -1,4 +1,4 @@
-* ## Commands to install Docker in different Folders (execute as administrator):
+* ## Commands to install Docker Desktop in different Folders (execute as administrator):
 
 `mklink /j "C:\ProgramData\Docker" "D:\Programas\Data\Docker"`  
 `mklink /j "C:\ProgramData\DockerDesktop" "D:\Programas\Data\DockerDesktop"`  
@@ -48,6 +48,8 @@ source: https://utf9k.net/blog/wsl2-vhd-issue/
 You’d never know it but your WSL packages live under %LOCALAPPDATA%/packages/<distro title surrounded by nonsense>. In my case, Debian lives at C:\Users\Marcus\AppData\Local\Packages\TheDebianProject.DebianGNULinux_76v4gfsz19hv4. If you visit your distro’s respective folder, you’ll find no virtual disk image in sight.
 
 The terms “uncompressed and unencrypted” tipped me off to check those blasted “advanced settings”. Under Right Click -> Properties -> General -> Advanced, I spotted Compress contents to save disk space was ticked for some reason. Unchecking it, then rerunning the WSL 1 -> 2 conversion worked as you’d hope.
+
+
 
 ### Commit Changes of a container
   
