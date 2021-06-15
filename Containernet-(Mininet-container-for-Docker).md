@@ -28,10 +28,7 @@ Containetnet Docker did not work "off-the-shelf". To amke it work was necessary 
 # Run ContainerNet
  sudo docker run --name containernet -it --rm --privileged --pid='host' -v /home/kuros/share:/containernet/examples -v /var/run/docker.sock:/var/run/docker.sock containernet/containernet  /bin/bash
  
-# Using Portainer.io
- 
- ``  docker run -d -p 8000:8000 -p 9000:9000 --name=portainer --restart=always -v /var/run/docker.sock:/var/run/docker.sock -v portainer_data:/data portainer/portainer-ce  ``
- http://0.0.0.0:9000
+
  
 # Using px4 SITL - Exporting port
  
