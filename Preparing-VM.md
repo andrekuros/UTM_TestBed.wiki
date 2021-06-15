@@ -1,6 +1,63 @@
 ## Commands
 ```
 sudo apt-get update
-sudo apt-get upgrade
+sudo apt-get upgrade (problens with nvidia graphics)
+sudo apt-get install net-tools
+
+```
+
+## Using SSH  
+   
+#### Activate on Linux
+```
+sudo apt-get install openssh-server  
+sudo service ssh status
+sudo nano /etc/ssh/sshd_config
+sudo service ssh restart
+```
+#### Access:
+`` ssh usuario@ip-alvo ``
+
+### Adjusting Windows NAT adapter
+
+```
+Get-NetAdapter
+New-NetIPAddress -IPAddress 192.168.0.1 -PrefixLength 24 -InterfaceIndex 66
+Get-VMSwitch
+Get-NetIPAddress -InterfaceAlias "vEthernet (default switch)"
+Remove-NetIPAddress -InterfaceAlias "vEthernet (default switch)" -IPAddress 172.20.48.1
+# Restart
+Disable-NetAdapter -Name 'vEthernet (Default Switch)' -PassThru -Confirm:$false
+
+##Melhor não mexer nisso por enquanto, usando Novo "External" de certo
+
+```
+Ref:
+[https://docs.microsoft.com/en-us/virtualization/hyper-v-on-windows/user-guide/setup-nat-network](https://docs.microsoft.com/en-us/virtualization/hyper-v-on-windows/user-guide/setup-nat-network)
+
+## Share Folder
+
+Share can be done directly in the interaface (if in use)
+
+## Install docker
+
+`` sudo apt-get install docker `` 
+
+## UMBRA
+https://github.com/hyperledger-labs/umbra
+
+''' 
+sudo apt install git make
+git clone https://github.com/hyperledger-labs/umbra
+cd umbra
+sudo make install
+
+make install-fabric
+
+''' 
+
+
+
+
 
 
