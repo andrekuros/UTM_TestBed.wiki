@@ -1,13 +1,14 @@
 Step 1: Create a new sudo user
-'''
+
+```
 sudo adduser fabric
 sudo usermod -aG sudo fabric
 su fabric
-'''
+```
 Step 2: cURL
+
 ```
 sudo apt-get update sudo apt-get install curl curl --version
-```
 sudo usermod -aG docker fabric
 ```
 
