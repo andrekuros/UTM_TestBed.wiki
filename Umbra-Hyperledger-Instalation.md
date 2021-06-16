@@ -43,7 +43,10 @@ curl -sSL http://bit.ly/2ysbOFE | bash -s
 Step 7: Test the Umbra fabric network
 
 ```
+
 python3 fabric/local-2orgs.py
+sudo nano /tmp/umbra/source/umbra/broker/operator.pyD
+
 umbra-cli --uuid umbra-cli --address 127.0.0.1:9988 --debug --source /tmp/umbra/fabric/
 ```
 # Inside Umbra-cli
@@ -56,3 +59,6 @@ begin
 end
 stop
 ```
+
+# Begin error Solution
+``sudo nano /usr/local/lib/python3.8/dist-packages/umbra-nspkg.pth``
