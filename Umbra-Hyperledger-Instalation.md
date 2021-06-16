@@ -14,16 +14,17 @@ sudo usermod -aG docker fabric
 
 Step 3: Golang
 ```
-curl -O https://storage.googleapis.com/golang/go1.11.linux-amd64.tar.gz
-tar xvf go1.11.linux-amd64.tar.gz
-export GOPATH=$HOME/go export PATH=$PATH:$GOPATH/bin
+//curl -O https://storage.googleapis.com/golang/go1.11.linux-amd64.tar.gz
+//tar xvf go1.11.linux-amd64.tar.gz
+sudo apt-get install golang
+//export GOPATH=$HOME/go export PATH=$PATH:$GOPATH/bin
 ```
 
 Step 4: Nodejs and npm
 
 ```
-curl -sL https://deb.nodesource.com/setup_8.x -o nodesource_setup.sh
-sudo bash nodesource_setup.sh
+//curl -sL https://deb.nodesource.com/setup_8.x -o nodesource_setup.sh
+//sudo bash nodesource_setup.sh
 sudo apt-get install nodejs
 ```
 
