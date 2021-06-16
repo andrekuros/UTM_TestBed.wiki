@@ -40,11 +40,19 @@ Step 6: Install Samples, Binaries and Docker Images
 curl -sSL http://bit.ly/2ysbOFE | bash -s
 ```
 
-Step 7: Test the fabric network
+Step 7: Test the Umbra fabric network
 
 ```
-cd fabric-samples/first-network
-./byfn.sh up
-Check
-./byfn down
+python3 fabric/local-2orgs.py
+umbra-cli --uuid umbra-cli --address 127.0.0.1:9988 --debug --source /tmp/umbra/fabric/
+```
+# Inside Umbra-cli
+
+```
+load /tmp/umbra/fabric/local-2orgs.json
+install
+start
+begin
+end
+stop
 ```
