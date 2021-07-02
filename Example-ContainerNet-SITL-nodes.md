@@ -1,7 +1,6 @@
 ## Run ContainerNet with Share
 ```
 sudo docker run --name containernet -it --rm --privileged --pid='host' -v /share:/containernet/examples -v /var/run/docker.sock:/var/run/docker.sock containernet/containernet /bin/bash
-
 ```   
 
 ## Python Example Code
