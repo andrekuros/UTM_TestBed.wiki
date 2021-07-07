@@ -25,10 +25,15 @@ Containetnet Docker did not work "off-the-shelf". To amke it work was necessary 
  In VM share through interface ubuntu
  Samba need to chande minimal protocol (20.04)
  
-# Run ContainerNet
+# Run ContainerNet to Study Case
+Local Machine Config:
+```
+ sudo docker run --name containernet -it --rm --privileged --pid='host' -v /share:/containernet/examples -v /var/run/docker.sock:/var/run/docker.sock containernet-kuros  /bin/bash
+```   
+Remote Machine Config:
+```
  sudo docker run --name containernet -it --rm --privileged --pid='host' -v /home/kuros/share:/containernet/examples -v /var/run/docker.sock:/var/run/docker.sock containernet/containernet  /bin/bash
- 
-
+``` 
  
 # Using px4 SITL - Exporting port
  
