@@ -28,7 +28,7 @@ Containetnet Docker did not work "off-the-shelf". To amke it work was necessary 
 # Run ContainerNet to Study Case
 Local Machine Config:
 ```
- sudo docker run --name containernet -it --rm --privileged --pid='host' -v /share:/containernet/examples -v /var/run/docker.sock:/var/run/docker.sock containernet-kuros  /bin/bash
+ sudo docker run --name containernet -it --rm --privileged --pid='host' -v /share:/containernet/examples -v /var/run/docker.sock:/var/run/docker.sock containernet_kuros  /bin/bash
 ```   
 Remote Machine Config:
 ```
