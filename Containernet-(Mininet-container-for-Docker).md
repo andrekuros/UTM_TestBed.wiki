@@ -32,7 +32,7 @@ Local Machine Config:
 ```   
 Remote Machine Config:
 ```
- sudo docker run --name containernet -it --rm --privileged --pid='host' -v /home/kuros/share:/containernet/examples -v /var/run/docker.sock:/var/run/docker.sock containernet/containernet  /bin/bash
+ sudo docker run --name containernet -it --rm --privileged --pid='host' -v /home/ieav/share:/containernet/examples -v /var/run/docker.sock:/var/run/docker.sock containernet/containernet  /bin/bash
 ``` 
  
 # Using px4 SITL - Exporting port
