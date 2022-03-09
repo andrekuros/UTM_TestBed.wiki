@@ -3,7 +3,7 @@
 sudo apt-get update
 sudo apt-get upgrade (problens with nvidia graphics)
 sudo apt-get install net-tools
-
+sudo apt install samba
 ```
 
 ## Using SSH  
@@ -37,7 +37,8 @@ Ref:
 
 ## Share Folder
 
-Share can be done directly in the interaface (if in use)
+sudo apt install samba
+Share can be done directly in the interface (if in use)
 
 ## Install docker
 
