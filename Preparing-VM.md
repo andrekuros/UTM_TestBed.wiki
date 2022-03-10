@@ -18,12 +18,6 @@ sudo service ssh restart
 #### Access:
 `` ssh usuario@ip-alvo ``
 
-### Adjusting Windows NAT adapter
-
-```
-Ref:
-[https://docs.microsoft.com/en-us/virtualization/hyper-v-on-windows/user-guide/setup-nat-network](https://docs.microsoft.com/en-us/virtualization/hyper-v-on-windows/user-guide/setup-nat-network)
-
 ## Share Folder
 
 sudo apt install samba
@@ -35,23 +29,23 @@ Share can be done directly in the interface (if in use)
 ref: https://docs.docker.com/engine/install/ubuntu/
 ```
 sudo apt-get remove docker docker-engine docker.io containerd runc
---
+```
 sudo apt-get install \
     apt-transport-https \
     ca-certificates \
     curl \
     gnupg \
     lsb-release
---
+```
+
 curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /usr/share/keyrings/docker-archive-keyring.gpg
---
+``
 sudo apt-get install docker-ce docker-ce-cli containerd.io
+`` 
 
-``` 
+## Portainer
 
-### Portainer
-
-Very useful interface to see conatiners accessed //[ip]:9000
+Very useful interface to see containers accessed //[ip]:9000
 
 ```
 docker volume create portainer_data
