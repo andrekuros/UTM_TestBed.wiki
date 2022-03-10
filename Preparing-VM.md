@@ -21,17 +21,6 @@ sudo service ssh restart
 ### Adjusting Windows NAT adapter
 
 ```
-Get-NetAdapter
-New-NetIPAddress -IPAddress 192.168.0.1 -PrefixLength 24 -InterfaceIndex 66
-Get-VMSwitch
-Get-NetIPAddress -InterfaceAlias "vEthernet (default switch)"
-Remove-NetIPAddress -InterfaceAlias "vEthernet (default switch)" -IPAddress 172.20.48.1
-# Restart
-Disable-NetAdapter -Name 'vEthernet (Default Switch)' -PassThru -Confirm:$false
-
-##Melhor não mexer nisso por enquanto, usando Novo "External" de certo
-
-```
 Ref:
 [https://docs.microsoft.com/en-us/virtualization/hyper-v-on-windows/user-guide/setup-nat-network](https://docs.microsoft.com/en-us/virtualization/hyper-v-on-windows/user-guide/setup-nat-network)
 
@@ -39,6 +28,7 @@ Ref:
 
 sudo apt install samba
 Share can be done directly in the interface (if in use)
+
 
 ## Install docker
 
@@ -58,6 +48,21 @@ curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o 
 sudo apt-get install docker-ce docker-ce-cli containerd.io
 
 ``` 
+
+### Portainer
+
+Very useful interface to see conatiners accessed //[ip]:9000
+
+```
+docker volume create portainer_data
+```
+```
+docker run -d -p 8000:8000 -p 9443:9443 --name portainer \
+    --restart=always \
+    -v /var/run/docker.sock:/var/run/docker.sock \
+    -v portainer_data:/data \
+    portainer/portainer-ce:2.11.1
+```   
 
 ## UMBRA
 https://github.com/hyperledger-labs/umbra
