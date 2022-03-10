@@ -30,6 +30,8 @@ ref: https://docs.docker.com/engine/install/ubuntu/
 ```
 sudo apt-get remove docker docker-engine docker.io containerd runc
 ```
+
+```
 sudo apt-get install \
     apt-transport-https \
     ca-certificates \
@@ -37,11 +39,12 @@ sudo apt-get install \
     gnupg \
     lsb-release
 ```
-
+```
 curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /usr/share/keyrings/docker-archive-keyring.gpg
-``
+```
+```
 sudo apt-get install docker-ce docker-ce-cli containerd.io
-`` 
+``` 
 
 ## Portainer
 
